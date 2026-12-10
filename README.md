@@ -3,4 +3,4 @@
 - 🌱 I’m currently learning translation, Linux, and history.
 - 💞️ I’m looking to collaborate on translations.
 - 🔧 My Linux desktop setup: [dotfiles](https://github.com/rjltrevisan/dotfiles).
-- 📫 How to reach me: [e-mail](mailto:rjltrevisan@gmail.com) or WhatsApp.
+- 📫 How to reach me: [e-mail](mailto:rjltrevisan@gmail.com) or [WhatsApp](https://wa.me/5511999384392).
